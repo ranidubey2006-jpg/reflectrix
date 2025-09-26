@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Reflectrix (Web)</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Reflectrix</h1>
+    <div class="hud">
+      <div>Level: <span id="levelNum">1</span></div>
+      <div>Score: <span id="score">100</span></div>
+      <div>Resets: <span id="resets">0</span></div>
+      <div>Stars: <span id="stars">—</span></div>
+    </div>
+  </header>
+
+  <main>
+    <aside class="controls">
+      <div class="tool">
+        <button id="tool-mirror">Place Mirror</button>
+        <button id="tool-eraser">Eraser</button>
+        <button id="tool-rotate">Rotate Mirror</button>
+      </div>
+
+      <div class="actions">
+        <button id="btn-reset">Reset Level</button>
+        <button id="btn-hint">Use Hint (-10)</button>
+        <button id="btn-next" disabled>Next Level</button>
+      </div>
+
+      <section class="instructions">
+        <h3>How to play</h3>
+        <ol>
+          <li>Place mirrors ( / or \ ) to guide the light from Source → Exit.</li>
+          <li>Click a cell to place; right-click rotates between / and \.</li>
+          <li>Use Hint to reveal a mirror (costs points).</li>
+        </ol>
+      </section>
+    </aside>
+
+    <section class="board-wrap">
+      <canvas id="board" width="640" height="640"></canvas>
+    </section>
+  </main>
+
+  <footer>
+    <small>Reflectrix — browser demo. Save your work and enjoy!</small>
+  </footer>
+
+  <script src="levels.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
